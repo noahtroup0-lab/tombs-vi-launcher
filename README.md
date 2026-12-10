@@ -1,4 +1,6 @@
-# Tombs VI Launcher
+# Tombs VI Launcher 1.0.9 change log below
+fixed controllers not working in 4.5.1
+fixed game saves not being recognized from original version of gimmzy larp
 
 Tombs VI Launcher is a Windows GUI for starting a selected Gimmzy LARP runtime with a game executable. The launcher includes these runtime versions:
 
